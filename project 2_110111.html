@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>To-Do List App</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+    }
+
+    .container {
+      max-width: 400px;
+      margin: 40px auto;
+      padding: 20px;
+      background-color: #fff;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+      color: #ff69b4; /* pink */
+      text-align: center;
+    }
+
+    #task-input {
+      width: 100%;
+      height: 40px;
+      padding: 10px;
+      margin-bottom: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    #add-task-btn {
+      width: 100%;
+      height: 40px;
+      background-color: #ff69b4; /* pink */
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    #add-task-btn:hover {
+      background-color: #ff85c0;
+    }
+
+    #task-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .task {
+      padding: 10px;
+      border-bottom: 1px solid #ccc;
+    }
+
+    .task.completed {
+      text-decoration: line-through;
+      color: #666;
+    }
+
+    .delete-btn {
+      float: right;
+      background-color: #ff69b4; /* pink */
+      color: #fff;
+      border: none;
+      padding: 5px 10px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .delete-btn:hover {
+      background-color: #ff85c0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>To-Do List</h1>
+    <input id="task-input" type="text" placeholder="Add new task">
+    <button id="add-task-btn">Add Task</button>
+    <ul id="task-list"></ul>
+  </div>
+  <script>
+    const taskInput = document.getElementById('task-input');
+    const addTaskBtn = document.getElementById('add-task-btn');
+    const taskList = document.getElementById('task-list');
+
+    addTaskBtn.addEventListener('click', addTask);
+
+    function addTask() {
+      const taskText = taskInput.value.trim();
+      if (taskText !== '') {
+        const task = document.createElement('li');
+        task.classList.add('task');
+        task.innerHTML = `
+          <span>${taskText}</span>
+          <button class="delete-btn">Delete</button>
+        `;
+        taskList.appendChild(task);
+        taskInput.value = '';
+
+        const deleteBtn = task.querySelector('.delete-btn');
+        deleteBtn.addEventListener('click', () => {
+          task.remove();
+        });
+
+        task.addEventListener('click', () => {
+          task.classList.toggle('completed');
+        });
+      }
+    }
+  </script>
+</body>
+</html>

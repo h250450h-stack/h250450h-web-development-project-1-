@@ -1,0 +1,34 @@
+body{
+                                                           
+    background-color: pink;
+    font-family:'Merriweather ',serif;
+    margin: 0;
+    padding: 0;
+  }
+
+
+    .profile-img{
+  width: 100px;
+  height: 100px;
+  margin: 10px;
+   border-radius:50%; 
+  object-fit:cover;        
+ 
+}
+
+    body {
+  background-image: url('me30.jpg');
+  background-size: cover;
+  background-position: cover;
+  background-repeat: no-repeat;
+  height: 100vh;
+  margin: 0;
+}
+    nav a{
+        background:pink;
+        color:black;
+        padding:5px 10px;
+        border-radius:12px;
+        font-size:0.9em;
+        margin:5px;
+    }

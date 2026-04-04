@@ -1,0 +1,85 @@
+styles.css
+========================= -->
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  background: black;
+  color: pink;
+  padding: 10px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin: 0 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.hero {
+  height: 100vh;
+  background: url('https://via.placeholder.com/1200') no-repeat center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.hero .btn {
+  background: blue;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+}
+
+.about {
+  display: flex;
+  padding: 20px;
+}
+
+.about img {
+  width: 300px;
+  margin-right: 20px;
+}
+
+.projects .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.contact input, textarea {
+  margin-bottom: 10px;
+  padding: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .about {
+    flex-direction: column;
+  }
+}

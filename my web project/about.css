@@ -1,0 +1,37 @@
+p{
+    color:white;
+  } 
+h1,h2,h3{
+         color:white;
+      } 
+    label{
+      color:white;
+    }      
+  
+  body {
+    background-color: pink;
+    font-family: 'Merriweather', serif;
+    margin: 0;
+    padding: 0;
+  }
+  nav a{
+    background:pink;
+    color:black;
+    padding:5px 10px;
+    border-radius:12px;
+    font-size:0.9em;
+    margin:5px;
+  }
+ 
+
+  body {
+  background-image: url('me1.jpg');
+  background-size: cover;
+  background-position: cover;
+  background-repeat: no-repeat;
+  height: 100vh;
+  margin: 0;
+}
+  
+  
+
